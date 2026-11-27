@@ -1,0 +1,95 @@
+1
+00:00:03,200 --> 00:00:06,716
+In January a roadmap reads like a clean architectural
+
+2
+00:00:06,716 --> 00:00:10,630
+blueprint; by December nobody agrees what actually shipped.
+
+3
+00:00:11,080 --> 00:00:15,144
+As-Built Plan lays a translucent tracing-vellum delivery
+
+4
+00:00:15,144 --> 00:00:18,700
+sheet directly over the frozen January cyanotype.
+
+5
+00:00:19,150 --> 00:00:23,090
+Shipped rooms sit flush, slipped items cast amber redline
+
+6
+00:00:23,090 --> 00:00:27,860
+displacement vectors, and late additions appear as pencilled annexes.
+
+7
+00:00:28,931 --> 00:00:33,398
+Pulling the vellum peel slider reveals the original January commitment
+
+8
+00:00:33,398 --> 00:00:36,971
+underneath and slides the as-built reality back over it.
+
+9
+00:00:37,773 --> 00:00:43,413
+Switching to the Slip lens highlights the worst displacement vectors across quarterly wings.
+
+10
+00:00:43,863 --> 00:00:48,603
+The Churn lens separates late-added annexes from revised baseline commitments.
+
+11
+00:00:49,407 --> 00:00:53,404
+The Today panel ranks the largest slips, at-risk in-progress
+
+12
+00:00:53,404 --> 00:00:57,067
+checkpoints, silent scope drops, and scope creep share.
+
+13
+00:00:57,517 --> 00:01:01,032
+Selecting an item focuses it on the blueprint and opens
+
+14
+00:01:01,032 --> 00:01:04,547
+its exact promised date, ship date, and revision trail.
+
+15
+00:01:05,352 --> 00:01:08,419
+Product leads can toggle between the full organisation
+
+16
+00:01:08,419 --> 00:01:11,032
+view and an individual item owner perspective.
+
+17
+00:01:11,840 --> 00:01:16,213
+Once the promise set is locked, every date shift, descope,
+
+18
+00:01:16,213 --> 00:01:21,340
+or cancellation flows through the Dispatcher with a recorded reason.
+
+19
+00:01:21,790 --> 00:01:25,465
+Items withdrawn at least twenty-eight days before quarter end with
+
+20
+00:01:25,465 --> 00:01:28,750
+a reason are reported separately instead of hiding quietly.
+
+21
+00:01:29,563 --> 00:01:33,198
+The Reliability report shows the honest kept rate with and
+
+22
+00:01:33,198 --> 00:01:37,773
+without late additions, plus Brier calibration across confidence buckets.
+
+23
+00:01:38,223 --> 00:01:42,239
+Each team also gets its geometric-mean planning-fallacy multiplier
+
+24
+00:01:42,239 --> 00:01:45,403
+for next year’s estimates—built on Microsoft Fabric.
